@@ -1,0 +1,8 @@
+ultralytics==8.4.116
+opencv-python==4.14.0.94
+pygame==2.6.1
+huggingface-hub==1.27.0
+requests==2.34.2
+PyYAML==6.0.3
+Pillow==12.3.0
+matplotlib==3.11.1

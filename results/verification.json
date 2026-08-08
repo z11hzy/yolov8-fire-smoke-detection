@@ -1,0 +1,69 @@
+﻿{
+    "status":  "verified",
+    "elapsed_hours":  5.3222061137358345,
+    "dataset_split_counts":  {
+                                 "train":  1200,
+                                 "val":  240,
+                                 "test":  200
+                             },
+    "csv_rows":  {
+                     "standard_epochs":  263,
+                     "optimized_epochs":  659,
+                     "threshold_sweep":  63,
+                     "test_predictions":  200,
+                     "events":  2
+                 },
+    "annotated_test_images":  200,
+    "alert_screenshots":  2,
+    "videos":  {
+                   "input":  {
+                                 "frames":  92,
+                                 "fps":  10.0,
+                                 "width":  640,
+                                 "height":  480
+                             },
+                   "annotated":  {
+                                     "frames":  92,
+                                     "fps":  10.0,
+                                     "width":  640,
+                                     "height":  480
+                                 }
+               },
+    "weights":  {
+                    "baseline":  {
+                                     "path":  "release:baseline_best.pt",
+                                     "bytes":  6229802,
+                                     "sha256":  "b91633799ceb052c814b4f8b77a37efc9a40f002d528df97d74463585fa4f28f",
+                                     "classes":  {
+                                                     "0":  "smoke",
+                                                     "1":  "fire"
+                                                 }
+                                 },
+                    "standard":  {
+                                     "path":  "release:standard_best.pt",
+                                     "bytes":  6313322,
+                                     "sha256":  "5deac1b006089ea90170688db10c446123dc9bacce939f74a516383e01522866",
+                                     "classes":  {
+                                                     "0":  "smoke",
+                                                     "1":  "fire"
+                                                 }
+                                 },
+                    "optimized":  {
+                                      "path":  "release:strong_augmentation_best.pt",
+                                      "bytes":  6352554,
+                                      "sha256":  "00d3906d82f08c1754b37c6f407e9dfd0b99435207caa1d5c497be5f696e520c",
+                                      "classes":  {
+                                                      "0":  "smoke",
+                                                      "1":  "fire"
+                                                  }
+                                  }
+                },
+    "required_reports":  {
+                             "GPU_EXPERIMENT_REPORT_CN.md":  1742,
+                             "RESUME_GPU_PROJECT_EXPERIENCE_CN.md":  1268,
+                             "summary.json":  8708,
+                             "training_curves.png":  364326,
+                             "threshold_heatmaps.png":  122079,
+                             "model_comparison.png":  33589
+                         }
+}
